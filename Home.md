@@ -7,6 +7,6 @@ Esse projeto é desenvolvido por graduandos da Universidade Presbiteriana Macken
 |-------|-----|-------|--------|
 | Erik Sardinha | 3164088-5 | erik.sardinha@hotmail.com | [@Erik](https://github.com/ErikSardinha) |
 | Henrique Velardo | 3164511-9 | henriquevelardo@hotmail.com | [@Henrique](https://github.com/henriquevelardo) | 
-| John Lennon | 3161138-9 |thales_add@hotmail.com | [@Thales](https://github.com/sr-adulis)|
+| John Lennon | 0000000-0 | | |
 | Sabrinna Delgado | 0000000-0 | | |
-| Thales Adulis | 0000000-0 | | |
+| Thales Adulis | 3161138-9 |thales_add@hotmail.com | [@Thales](https://github.com/sr-adulis)|
